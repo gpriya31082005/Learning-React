@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acme About Page</title>
+    <style>
+        .top {
+            display: flex;
+            background-color: rgb(49, 73, 74);
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        ul {
+            display: flex;
+            justify-content: space-around;
+            list-style: none;
+            gap: 10px;
+            font-weight: 500;
+            /* color: white; */
+            margin-right: 14px;
+
+        }
+
+        a {
+            text-decoration: none;
+            text-transform: uppercase;
+            color: white;
+        }
+
+        a:hover {
+            color: orangered;
+        }
+
+        span div {
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            display: flex;
+            gap: 5px;
+            height: 20vh;
+            align-items: center;
+        }
+
+        .first {
+            color: orangered;
+        }
+
+        .separation {
+            background-color: orangered;
+            height: 3px;
+
+        }
+
+
+        .newsletter {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            background-color: rgb(49, 73, 74);
+            height: 20vh;
+        }
+
+        div input {
+            padding: 5px 5px 3px 14px;
+            font-size: 12px;
+
+        }
+
+        button {
+            padding: 7px;
+            background-color: orangered;
+            color: white;
+            font-weight: 600;
+
+        }
+
+        .main {
+
+            text-align: center;
+            margin: 4% 10% 4% 10%;   
+            /* top right bottom left */
+
+        }
+
+        .main div:nth-of-type(1),
+        .main div:nth-of-type(2),
+        .main div:nth-of-type(3) {
+            background-color: aliceblue;
+
+        }
+
+        .main div:nth-of-type(4) {
+            background-color: rgb(49, 73, 74);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .input_OF_quote input {
+            width: 75%;
+        }
+
+        .input_OF_quote button {
+            width: 15%;
+        }
+
+        ul li:nth-of-type(3) a {
+            color: orangered;
+            font-weight: bolder;
+        }
+
+        footer {
+            background-color: orangered;
+            color: white;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 7px;
+
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            box-sizing: border-box;
+            min-width: 100%;
+            max-width: 100%;
+            margin: auto;
+            padding: 0;
+        }
+
+        @media(max-width:768px) {
+            nav>.top {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: 13vh;
+                padding: 22px;
+            }
+
+            .newsletter {
+                padding-top: 7px;
+            }
+
+            .newsletter,
+            .two {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: fit-content;
+                gap: 1px;
+                text-align: center;
+
+            }
+
+            .two button {
+
+                font-size: large;
+                width: 100%;
+
+            }
+
+            .input_OF_quote button {
+                width: fit-content;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <span class="top">
+            <div><span class="first">Acme</span> Web Design</div>
+            <ul>
+                <li><a href="01_webUI_Home.html">Home</a></li>
+                <li><a href="01_webUI_About.html">About</a></li>
+                <li><a href="01_webUI_Services.html">Services</a></li>
+            </ul>
+        </span>
+    </nav>
+    <div class="separation"></div>
+
+    <nav class="newsletter">
+        <span class="one">Subscribe To Our Newsletter</span>
+        <div class="two">
+            <input type="text" placeholder="Enter Email">
+            <button>Subscribe</button>
+        </div>
+    </nav>
+    <div class="main">
+        <h3>Services</h3>
+        <div>
+            <h3>website Design</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, velit ab autem nisi mollitia aut harum
+                beatae eum iste est adipisci quae quidem dolor possimus dolores error magnam quasi odit praesentium,
+                odio minima distinctio!</p>
+        </div>
+        <div>
+            <h3>website Maintenance</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, velit ab autem nisi mollitia aut harum
+                beatae eum iste est adipisci quae quidem dolor possimus dolores error magnam quasi odit praesentium,
+                odio minima distinctio!</p>
+        </div>
+        <div>
+            <h3>Website Hosting</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, velit ab autem nisi mollitia aut harum
+                beatae eum iste est adipisci quae quidem dolor possimus dolores error magnam quasi odit praesentium,
+                odio minima distinctio!</p>
+        </div>
+        <div class="input_OF_quote">
+            <h3>Get A Quote</h3>
+            Name
+            <input type="text" placeholder="Name">
+            Email
+            <input type="text" placeholder="Email Address">
+            Message
+            <input type="text" placeholder="Message">
+            <button>Send</button>
+        </div>
+    </div>
+    <footer class="copyright">
+        Acme Web Design,Copyright@2017
+    </footer>
+</body>
+
+</html>
